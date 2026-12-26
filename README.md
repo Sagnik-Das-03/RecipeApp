@@ -1,7 +1,9 @@
 
-# PalateCraft(Recipe App)
+<img src="screenshots/icon.webp" width="96" alt="App icon" />
 
-A native android application that let's you search for a Recipe by its initial letter, name of dish, category, area or by ingredients and let's you store it offline for further use.
+# PalateCraft (Recipe App)
+
+A native Android app that lets you search for recipes by first letter, name, category, area or ingredient, and save them to read offline.
 
 
 ## Demo
@@ -12,16 +14,13 @@ A native android application that let's you search for a Recipe by its initial l
 
 ## Screenshots
 
-<p float="middle">
-    <img src='https://github.com/Sagnik-Das-03/RecipeApp/blob/app/ReadmeAsssets/app%20(2).jpg' title='input 1' width='250' alt='input 1' />
-    <img src='https://github.com/Sagnik-Das-03/RecipeApp/blob/app/ReadmeAsssets/app%20(1).jpg' title='input 2' width='250' alt='input 2' />
-    <img src='https://github.com/Sagnik-Das-03/RecipeApp/blob/app/ReadmeAsssets/app%20(6).jpg' title='input 3' width='250' alt='input 3' />
-    <img src='https://github.com/Sagnik-Das-03/RecipeApp/blob/app/ReadmeAsssets/app%20(7).jpg' title='input 4' width='250' alt='input 4' />
-    <img src='https://github.com/Sagnik-Das-03/RecipeApp/blob/app/ReadmeAsssets/app%20(8).jpg' title='input 5' width='250' alt='input 5' />
-    <img src='https://github.com/Sagnik-Das-03/RecipeApp/blob/app/ReadmeAsssets/app%20(3).jpg' title='input 6' width='250' alt='input 6' />
-    <img src='https://github.com/Sagnik-Das-03/RecipeApp/blob/app/ReadmeAsssets/app%20(4).jpg' title='input 7' width='250' alt='input 7' />
-    <img src='https://github.com/Sagnik-Das-03/RecipeApp/blob/app/ReadmeAsssets/app%20(5).jpg' title='input 7' width='250' alt='input 7' />
- </p>
+<p>
+  <img src="screenshots/1.webp" width="200" alt="Recipe of the day" />
+  <img src="screenshots/2.webp" width="200" alt="Instructions" />
+  <img src="screenshots/3.webp" width="200" alt="Ingredients" />
+  <img src="screenshots/4.webp" width="200" alt="Categories" />
+  <img src="screenshots/5.webp" width="200" alt="Areas" />
+</p>
 
 
 ## API Reference
@@ -39,8 +38,9 @@ A native android application that let's you search for a Recipe by its initial l
 
 ## Features
 
+- A new recipe of the day on the home screen
 - Light/Dark mode Support
-- Offline Database to Store data offline in case of no internet connnection
+- Offline database for saved recipes, for when there is no internet connection
 - Material3 Theme
 - Search by Initial Letter, Name, Category, Area or Main Ingredient
 - Embedded Youtube Player to play recipe videos
@@ -92,8 +92,6 @@ Koin (*Dependency Injection*), Compose Nav Destinations (*Navigation*), Coil (*I
 
 
 ## Optimizations
-
-What optimizations did you make in your code? E.g. refactors, performance improvements, accessibility
 
 - Separation of local and remote data sources
 - Separation of Data and UI layers
